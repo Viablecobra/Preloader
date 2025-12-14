@@ -90,17 +90,5 @@ Java_com_origin_launcher_Launcher_MinecraftActivity_nativeOnLauncherLoaded(
         g_modsInitialized = true;
         logger.debug("Mods initialized successfully");
     }
-}
-
-JNIEXPORT void JNICALL
-Java_com_origin_launcher_Launcher_MinecraftLauncher_nativeOnLauncherLoaded(
-        JNIEnv* env,
-        jobject thiz,
-        jstring libPath
-) {
-
-
-    Java_com_origin_launcher_Launcher_MinecraftActivity_nativeOnLauncherLoaded(env, thiz, libPath);
-}
-
+  }
 }
